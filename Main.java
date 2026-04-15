@@ -21,6 +21,8 @@ public class Main {
         v.inserir(30);
         System.out.print("Após inserir 10, 20, 30: ");
         v.exibir(); // esperado: [10, 20, 30]
+        System.out.println("Tamanho interno antes de dobrar: " + v.getTamanho()); // esperado: 3
+        System.out.println("Num elementos antes de inserir no vetor cheio:   " + v.getNumElementos()); // esperado: 3
 
         // dobrar tamanho ao inserir com vetor cheio
         v.inserir(40);
